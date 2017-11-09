@@ -28,7 +28,7 @@ By Bradley Holt and Mark Sturdevant
 
 # Video
 
-* TODO
+* https://ibm.box.com/s/6n1z3xz29davt5mscj5deeqpbr8vio24
 
 # Overview
 
@@ -60,7 +60,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog
 
-TODO
+* https://developer.ibm.com/code/?p=25340&preview=true
 
 # Links
 
