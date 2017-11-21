@@ -28,7 +28,7 @@ By Bradley Holt and Mark Sturdevant
 
 # Video
 
-* https://ibm.box.com/s/6n1z3xz29davt5mscj5deeqpbr8vio24
+* https://youtu.be/hsq0sUAM-1I
 
 # Overview
 
